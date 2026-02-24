@@ -2,22 +2,25 @@
 
 **Duración total:** 240 horas  
 **Nivel:** Profesional – Enfoque Industrial  
-**Modalidad sugerida:** 60% práctica – 40% teoría  
-**Dirigido a:** Estudiantes de últimos semestres de ingeniería, negocios, TI o áreas afines.
+**Modalidad sugerida:** 60% práctica – 40% teoría 
 
 ---
 
 # Objetivo General
 
-Formar profesionistas capaces de diseñar, construir y automatizar soluciones de inteligencia artificial aplicadas a la industria mexicana, integrando extracción, almacenamiento, limpieza, modelado predictivo, visualización y orquestación de pipelines de datos en entornos productivos reales.
+Formar profesionistas capaces de diseñar, construir y automatizar soluciones de inteligencia artificial para la industria mexicana.
+El flujo de datos
 
+Diseñar, implementar y automatizar un flujo de datos industrial completo bajo el modelo ELT, utilizando Data Lake, arquitectura Bronze/Silver/Gold, SQL y orquestación con Airflow, para construir soluciones analíticas y predictivas listas para producción. Generar inteligencia de negocio lista para toma de decisiones.
+
+Dominar Python como herramienta base para análisis y procesamiento industrial de datos.
 ---
 
 # Perfil de Egreso
 
-Al finalizar el diplomado, el participante será capaz de:
+Al finalizar el diplomado, el egresado será capaz de:
 
-- Extraer datos estructurados y no estructurados.
+- Extraer datos via scraper (minería de datos)
 - Diseñar bases de datos industriales bajo enfoque ELT.
 - Implementar procesos de limpieza y transformación de datos.
 - Aplicar modelos estadísticos y predictivos.
@@ -26,9 +29,11 @@ Al finalizar el diplomado, el participante será capaz de:
 - Implementar soluciones reproducibles orientadas a entornos empresariales.
 
 **Perfil laboral objetivo:**
-- Data Analyst Industrial
+Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene mayor empleabilidad.
+- Jr Data Analyst
 - Jr Data Engineer
-- Jr Machine Learning Engineer
+- Jr Data Scientist
+- Jr DevOps
 
 ---
 
@@ -47,33 +52,38 @@ Al finalizar el diplomado, el participante será capaz de:
 
 ---
 
-# MÓDULO 1 — Python para Ciencia de Datos (35 h)
 
-## Objetivo
-Dominar Python como herramienta base para análisis y procesamiento industrial de datos.
+# 🧱 Módulo 1 — Fundamentos de Arquitectura de Datos Industrial (35h)
 
 ## Contenido
 
-### 1.1 Fundamentos de Python (10 h)
+### 1.0 Casos de negocio (5 h)
+- Casos reales en industria mexicana
+	-  Monitoreo de precios y caracteristicas
+    - Forecast de presupuesto/gasto
+    - Detección de piezas de manufactura
+- ETL vs ELT
+- Arquitectura moderna de datos
+- Data Lake vs Data Warehouse
+- Medallion Architecture (Bronze / Silver / Gold)
+- Data lineage
+- Buenas prácticas de diseño de capas
+
+
+### 1.1 Fundamentos de Python (5 h)
 - Tipos de datos
 - Estructuras de control
 - Funciones
 - Manejo de archivos
 
-### 1.2 Entorno de trabajo profesional (5 h)
-- Entornos virtuales
+### 1.2 Entorno de trabajo profesional (10 h)
+- Entornos virtuales (Conda, venv)
 - Control de versiones básico (Git)
-- Estructuración de proyectos
+- Estructuración de proyectos (Github Projects)
 
 ### 1.3 Librerías para ciencia de datos (15 h)
 - NumPy
 - Pandas
-- Matplotlib
-- Seaborn
-
-### 1.4 Análisis exploratorio aplicado (5 h)
-- EDA industrial
-- Casos de manufactura, retail y energía
 
 ---
 
@@ -111,11 +121,10 @@ Extraer datos del ecosistema digital industrial y fuentes abiertas.
 ### 3.1 Web Scraping con Python (12 h)
 - Requests
 - BeautifulSoup
-- Selenium
+- vipe coding para generar scrapers (LLMs)
 
 ### 3.2 APIs REST (5 h)
 - Consumo de APIs
-- Datos abiertos en México
 
 ### 3.3 Automatización de extracción (5 h)
 - Buenas prácticas
@@ -298,3 +307,23 @@ El egresado será capaz de diseñar e implementar un sistema completo de IA indu
 Extracción → Base de datos → Limpieza → Modelo → Forecast → Dashboard → Automatización
 
 En un entorno reproducible y orientado a producción empresarial.
+
+
+
+———— Airflow DAG
+
+Scraper
+     ↓
+MinIO (Bronze)
+     ↓
+Transformación/Limpieza Python
+     ↓
+SQL Server (Silver)
+     ↓
+Modelo predictivo ML
+     ↓
+Agregaciones
+     ↓
+Tablas/Vistas  (Gold)
+     ↓
+Visualizaciones en Power BI 
