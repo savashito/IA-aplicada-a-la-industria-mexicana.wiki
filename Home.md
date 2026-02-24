@@ -62,12 +62,13 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
 	-  Monitoreo de precios y caracteristicas
     - Forecast de presupuesto/gasto
     - Detección de piezas de manufactura
-- ETL vs ELT
-- Arquitectura moderna de datos
-- Data Lake vs Data Warehouse
-- Medallion Architecture (Bronze / Silver / Gold)
-- Data lineage
-- Buenas prácticas de diseño de capas
+- Fundamentos de arquitectura de datos
+    - ETL vs ELT
+    - Arquitectura moderna de datos
+    - Data Lake vs Data Warehouse
+    - Medallion Architecture (Bronze / Silver / Gold)
+    - Data lineage
+    - Buenas prácticas de diseño de capas
 
 
 ### 1.1 Fundamentos de Python (5 h)
