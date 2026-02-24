@@ -41,7 +41,7 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
 
 | Módulo | Nombre | Horas |
 |--------|--------|--------|
-| 1 | Python para Ciencia de Datos | 35 |
+| 1 | Fundamentos de Arquitectura de Datos Industrial | 35 |
 | 2 | Estadística y Detección de Anomalías | 25 |
 | 3 | Minería de Datos y APIs | 25 |
 | 4 | Limpieza, Calidad y Feature Engineering | 30 |
