@@ -1,6 +1,6 @@
 # Diplomado: IA Aplicada a la Industria Mexicana
 
-**Duración total:** 240 horas  
+**Duración total:** 255 horas  
 **Nivel:** Profesional – Enfoque Industrial  
 **Modalidad sugerida:** 60% práctica – 40% teoría 
 
@@ -9,26 +9,25 @@
 # Objetivo General
 
 Formar profesionistas capaces de diseñar, construir y automatizar soluciones de inteligencia artificial para la industria mexicana.
-El flujo de datos
 
-Diseñar, implementar y automatizar un flujo de datos industrial completo bajo el modelo ELT, utilizando Data Lake, arquitectura Bronze/Silver/Gold, SQL y orquestación con Airflow, para construir soluciones analíticas y predictivas listas para producción. Generar inteligencia de negocio lista para toma de decisiones.
+El egresado dominará el flujo completo de datos industrial bajo el modelo ELT — desde la extracción hasta el despliegue de modelos — utilizando Data Lake, arquitectura Bronze/Silver/Gold, SQL, orquestación con Airflow y exposición de modelos vía FastAPI, para construir soluciones analíticas y predictivas listas para producción.
 
-Dominar Python como herramienta base para análisis y procesamiento industrial de datos.
 ---
 
 # Perfil de Egreso
 
 Al finalizar el diplomado, el egresado será capaz de:
 
-- Extraer datos via scraper (minería de datos)
-- Diseñar bases de datos industriales bajo enfoque ELT.
-- Implementar procesos de limpieza y transformación de datos.
-- Aplicar modelos estadísticos y predictivos.
-- Construir dashboards ejecutivos para toma de decisiones.
-- Automatizar pipelines de datos usando orquestadores industriales.
-- Implementar soluciones reproducibles orientadas a entornos empresariales.
+- Extraer datos vía scraper (minería de datos) y APIs REST
+- Diseñar bases de datos industriales bajo enfoque ELT
+- Implementar procesos de limpieza y transformación de datos
+- Aplicar modelos estadísticos y predictivos
+- Construir dashboards ejecutivos para toma de decisiones
+- Automatizar pipelines de datos usando orquestadores industriales
+- Exponer modelos como endpoints REST con FastAPI
+- Implementar soluciones reproducibles orientadas a entornos empresariales
 
-**Perfil laboral objetivo:**
+**Perfil laboral objetivo:**  
 Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene mayor empleabilidad.
 - Jr Data Analyst
 - Jr Data Engineer
@@ -37,30 +36,31 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
 
 ---
 
-# Estructura del Diplomado (240 horas)
+# Estructura del Diplomado (255 horas)
 
 | Módulo | Nombre | Horas |
-|--------|--------|--------|
-| 1 | Fundamentos de Arquitectura de Datos Industrial | 35 |
+|--------|--------|-------|
+| 1 | Fundamentos de Arquitectura de Datos Industrial | 33 |
 | 2 | Estadística y Detección de Anomalías | 25 |
-| 3 | Minería de Datos y APIs | 25 |
+| 3 | Minería de Datos y APIs | 23 |
 | 4 | Limpieza, Calidad y Feature Engineering | 30 |
 | 5 | Bases de Datos y SQL Server | 30 |
-| 6 | Modelos Predictivos y Forecast | 35 |
-| 7 | Visualización Industrial (Power BI) | 20 |
+| 6 | Modelos Predictivos y Forecast | 34 |
+| 7 | Visualización Industrial (Power BI) | 25 |
 | 8 | Automatización y Orquestación con Airflow | 40 |
+| 9 | Despliegue de Modelos con FastAPI *(nuevo)* | 15 |
+| | **TOTAL** | **255** |
 
 ---
 
-
-# 🧱 Módulo 1 — Fundamentos de Arquitectura de Datos Industrial (35h)
+# 🧱 Módulo 1 — Fundamentos de Arquitectura de Datos Industrial (33h)
 
 ## Contenido
 
 ### 1.0 Casos de negocio (5 h)
 - Casos reales en industria mexicana
-	-  Monitoreo de precios y caracteristicas
-    - Forecast de presupuesto/gasto
+    - Monitoreo de precios y características de producto
+    - Forecast de presupuesto / gasto
     - Detección de piezas de manufactura
 - Fundamentos de arquitectura de datos
     - ETL vs ELT
@@ -70,19 +70,25 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
     - Data lineage
     - Buenas prácticas de diseño de capas
 
+### 1.1 Bash y Línea de Comandos *(nuevo)* (3 h)
+> Prerequisito esencial para Docker y Airflow (Módulo 8)
+- Navegación de directorios y manejo de archivos
+- Redirección, tuberías (pipes) y comandos encadenados
+- Variables de entorno y scripts básicos (.sh)
+- Permisos de archivos y procesos en segundo plano
 
-### 1.1 Fundamentos de Python (5 h)
+### 1.2 Fundamentos de Python (5 h)
 - Tipos de datos
 - Estructuras de control
 - Funciones
 - Manejo de archivos
 
-### 1.2 Entorno de trabajo profesional (10 h)
+### 1.3 Entorno de trabajo profesional (7 h)
 - Entornos virtuales (Conda, venv)
 - Control de versiones básico (Git)
 - Estructuración de proyectos (Github Projects)
 
-### 1.3 Librerías para ciencia de datos (15 h)
+### 1.4 Librerías para ciencia de datos (13 h)
 - NumPy
 - Pandas
 
@@ -112,7 +118,7 @@ Aplicar fundamentos estadísticos en control y análisis de procesos industriale
 
 ---
 
-# MÓDULO 3 — Minería de Datos y APIs (25 h)
+# MÓDULO 3 — Minería de Datos y APIs (23 h)
 
 ## Objetivo
 Extraer datos del ecosistema digital industrial y fuentes abiertas.
@@ -122,12 +128,13 @@ Extraer datos del ecosistema digital industrial y fuentes abiertas.
 ### 3.1 Web Scraping con Python (12 h)
 - Requests
 - BeautifulSoup
-- vipe coding para generar scrapers (LLMs)
+- Selenium / Playwright (sitios con JavaScript)
+- Vibe coding para generar scrapers (LLMs)
 
 ### 3.2 APIs REST (5 h)
 - Consumo de APIs
 
-### 3.3 Automatización de extracción (5 h)
+### 3.3 Automatización de extracción (3 h)
 - Buenas prácticas
 - Manejo de errores
 
@@ -193,7 +200,7 @@ Diseñar y consultar bases de datos empresariales bajo enfoque ELT.
 
 ---
 
-# MÓDULO 6 — Modelos Predictivos y Forecast (35 h)
+# MÓDULO 6 — Modelos Predictivos y Forecast (34 h)
 
 ## Objetivo
 Construir modelos predictivos aplicados a demanda, producción y riesgo industrial.
@@ -204,6 +211,7 @@ Construir modelos predictivos aplicados a demanda, producción y riesgo industri
 - Train/Test split
 - Overfitting
 - Métricas de evaluación
+- Validación cruzada (Cross-validation)
 
 ### 6.2 Modelos de ensamble (10 h)
 - Random Forest
@@ -215,7 +223,7 @@ Construir modelos predictivos aplicados a demanda, producción y riesgo industri
 - AutoETS
 - Estacionalidad
 
-### 6.4 Evaluación industrial (7 h)
+### 6.4 Evaluación industrial (6 h)
 - MAE
 - RMSE
 - Backtesting
@@ -223,7 +231,7 @@ Construir modelos predictivos aplicados a demanda, producción y riesgo industri
 
 ---
 
-# MÓDULO 7 — Visualización Industrial (Power BI) (20 h)
+# MÓDULO 7 — Visualización Industrial (Power BI) (25 h)
 
 ## Objetivo
 Construir dashboards ejecutivos para la toma de decisiones empresariales.
@@ -240,10 +248,16 @@ Construir dashboards ejecutivos para la toma de decisiones empresariales.
 - DAX básico
 - Medidas
 
-### 7.3 Dashboard industrial final (5 h)
+### 7.3 Transformación de datos con Power Query *(nuevo)* (5 h)
+- Conexión a SQL Server y fuentes externas
+- Limpieza y transformación dentro de Power BI
+- Parámetros y consultas reutilizables
+
+### 7.4 Dashboard industrial final (5 h)
 - Ventas
 - Producción
 - Forecast
+- Conexión en vivo con datos
 
 ---
 
@@ -254,10 +268,11 @@ Implementar pipelines automatizados industriales para producción de modelos y d
 
 ## Contenido
 
-### 8.1 Fundamentos de Data Engineering (5 h)
-- ETL vs ELT
-- Arquitectura moderna
-- Data Warehouse
+### 8.1 Patrones avanzados de Data Engineering (5 h)
+- Idempotencia en pipelines (re-ejecuciones seguras)
+- Particionamiento de datos por fecha
+- Estrategias de carga incremental vs. full refresh
+- Gestión de dependencias entre tareas
 
 ### 8.2 Docker básico (5 h)
 - Contenerización
@@ -282,9 +297,48 @@ Implementar pipelines automatizados industriales para producción de modelos y d
 
 ---
 
+# 🆕 MÓDULO 9 — Despliegue de Modelos con FastAPI (15 h)
+
+## Objetivo
+Exponer modelos de machine learning como servicios REST consumibles por aplicaciones y dashboards empresariales.
+
+## ¿Por qué FastAPI y no Flask?
+FastAPI fue diseñado específicamente para APIs modernas. Sus ventajas frente a Flask para despliegue de modelos ML:
+- **Validación automática** de datos de entrada con Pydantic — evita errores silenciosos en producción
+- **Documentación interactiva automática** (Swagger UI) sin configuración adicional
+- **Soporte nativo async/await** — mayor rendimiento bajo carga
+- Es el estándar adoptado por equipos de datos modernos en la industria
+
+## Contenido
+
+### 9.1 Fundamentos de FastAPI (4 h)
+- Instalación y estructura de proyecto
+- Endpoints GET y POST
+- Validación de datos con Pydantic
+- Documentación automática (Swagger / ReDoc)
+
+### 9.2 Integración de modelos ML (5 h)
+- Serialización de modelos con joblib / pickle
+- Carga de modelo al iniciar el servidor
+- Endpoint de predicción: recibe datos, devuelve forecast
+- Manejo de errores y códigos de respuesta HTTP
+
+### 9.3 FastAPI + Docker (3 h)
+- Dockerfile para empaquetar el servicio
+- Variables de entorno para configuración
+- Despliegue reproducible en entorno local
+
+### 9.4 Proyecto: API de Forecast Industrial (3 h)
+- Endpoint que consume el modelo predictivo del Módulo 6
+- Pruebas con datos reales modificados
+- Validación del endpoint con Postman y desde Python (requests)
+- Consumo desde Power BI como caso opcional avanzado (vía conector Web)
+
+---
+
 # Proyecto Integrador Final (Transversal)
 
-Durante el diplomado se desarrollará un proyecto aplicado a un sector industrial mexicano, tales como:
+Durante el diplomado se desarrollará un proyecto aplicado con datos industriales reales modificados, que integra todos los módulos del programa. Sectores posibles:
 
 - Forecast de demanda en retail
 - Optimización de producción manufacturera
@@ -294,10 +348,12 @@ Durante el diplomado se desarrollará un proyecto aplicado a un sector industria
 ## Requisitos obligatorios
 
 - Pipeline ELT documentado
-- Base de datos estructurada
-- Modelo predictivo validado
-- Dashboard ejecutivo funcional
-- DAG automatizado ejecutándose correctamente
+- Bronze Layer en MinIO (archivos crudos: JSON, CSV, Parquet)
+- Silver y Gold en SQL Server (datos limpios y agregaciones analíticas)
+- Modelo predictivo validado con métricas industriales
+- Dashboard ejecutivo funcional en Power BI
+- DAG de Airflow ejecutándose correctamente
+- Endpoint FastAPI exponiendo el modelo en producción
 
 ---
 
@@ -305,26 +361,29 @@ Durante el diplomado se desarrollará un proyecto aplicado a un sector industria
 
 El egresado será capaz de diseñar e implementar un sistema completo de IA industrial que integre:
 
-Extracción → Base de datos → Limpieza → Modelo → Forecast → Dashboard → Automatización
+**Extracción → Base de datos → Limpieza → Modelo → Forecast → API → Dashboard → Automatización**
 
 En un entorno reproducible y orientado a producción empresarial.
 
+---
 
+## Arquitectura del Sistema (Airflow DAG)
 
-———— Airflow DAG
-
-Scraper
+```
+Scraper / API
      ↓
-MinIO (Bronze)
+MinIO (Bronze — archivos crudos)
      ↓
-Transformación/Limpieza Python
+Transformación / Limpieza Python
      ↓
-SQL Server (Silver)
+SQL Server (Silver — datos limpios)
      ↓
 Modelo predictivo ML
      ↓
 Agregaciones
      ↓
-Tablas/Vistas  (Gold)
-     ↓
-Visualizaciones en Power BI 
+SQL Server (Gold — vistas y tablas analíticas)
+     ↓                        ↓
+FastAPI (predicciones      Power BI (reportes
+en tiempo real)            históricos directos)
+```
