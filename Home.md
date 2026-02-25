@@ -48,7 +48,7 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
 | 6 | Modelos Predictivos y Forecast | 34 |
 | 7 | Visualización Industrial (Power BI) | 25 |
 | 8 | Automatización y Orquestación con Airflow | 40 |
-| 9 | Despliegue de Modelos con FastAPI *(nuevo)* | 15 |
+| 9 | Despliegue de Modelos con FastAPI | 15 |
 | | **TOTAL** | **255** |
 
 ---
@@ -70,7 +70,7 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
     - Data lineage
     - Buenas prácticas de diseño de capas
 
-### 1.1 Bash y Línea de Comandos *(nuevo)* (3 h)
+### 1.1 Bash y Línea de Comandos (3 h)
 > Prerequisito esencial para Docker y Airflow (Módulo 8)
 - Navegación de directorios y manejo de archivos
 - Redirección, tuberías (pipes) y comandos encadenados
@@ -248,7 +248,7 @@ Construir dashboards ejecutivos para la toma de decisiones empresariales.
 - DAX básico
 - Medidas
 
-### 7.3 Transformación de datos con Power Query *(nuevo)* (5 h)
+### 7.3 Transformación de datos con Power Query (5 h)
 - Conexión a SQL Server y fuentes externas
 - Limpieza y transformación dentro de Power BI
 - Parámetros y consultas reutilizables
