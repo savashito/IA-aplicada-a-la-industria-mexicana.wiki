@@ -61,11 +61,6 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
 
 **Descripción de costos:**
 
-- A cada profesor se les pagará 600 MXN por cada hora.
-- Se requiere 600 MXN × 245 = 147,000
-- La UNAM retiene el 35%, por lo que 147,000 × 0.6 = 245,000
-- Más otros gastos de licencias, costo de servidores para un total de 300,000
-- Requerimos 15 alumnos que paguen 20,000 MXN para cubrir los gastos.
 
 **Cupo:**
 
