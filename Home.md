@@ -48,7 +48,7 @@ Perfil híbrido industrial (arquitectura + analítica). El perfil híbrido tiene
 | 2 | Minería de Datos y APIs (R. Savage) | 23 |
 | 3 | Limpieza, Calidad y Feature Engineering (Luis) | 30 |
 | 4 | Bases de Datos y SQL Server | 30 |
-- | 5 | Estadística y Detección de Anomalías (Gerardo Carrera) | 25 |
+| 5 | Estadística y Detección de Anomalías (Gerardo Carrera) | 25 |
 | 6 | Modelos Predictivos y Forecast (Gerardo Carrera) | 34 |
 | 7 | Visualización Industrial (Leon Palafox) | 25 |
 | 8 | Automatización y Orquestación (R. Savage) | 20 |
